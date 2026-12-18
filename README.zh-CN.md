@@ -23,14 +23,14 @@
 ## 安装
 
 ```bash
-# 从 npm 安装
-pi install npm:pi-btw-zen
-
-# 或直接从 GitHub 安装
+# 从 GitHub 安装
 pi install git:github.com/lidaxian121/pi-btw-zen
 
+# 或锁定到指定 Release 版本
+pi install git:github.com/lidaxian121/pi-btw-zen@v0.1.0
+
 # 仅本次试用（不写入配置）
-pi -e npm:pi-btw-zen
+pi -e git:github.com/lidaxian121/pi-btw-zen
 ```
 
 > 若之前装过其他 `/btw` 扩展（如 `pi-btw` 或 `@narumitw/pi-btw`），请先卸载以免命令冲突，再执行 `/reload`。

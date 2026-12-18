@@ -18,22 +18,22 @@ Many `/btw` extensions spawn a separate sub-session that appends extra text to t
 
 ## Install
 
-### From npm
-
-```bash
-pi install npm:pi-btw-zen
-```
-
 ### From GitHub
 
 ```bash
 pi install git:github.com/lidaxian121/pi-btw-zen
 ```
 
+Pin to a specific release tag:
+
+```bash
+pi install git:github.com/lidaxian121/pi-btw-zen@v0.1.0
+```
+
 ### Try once without installing
 
 ```bash
-pi -e npm:pi-btw-zen
+pi -e git:github.com/lidaxian121/pi-btw-zen
 ```
 
 > If you previously installed another `/btw` package (such as `pi-btw` or `@narumitw/pi-btw`), remove it first to avoid `/btw` command conflicts, then run `/reload`.

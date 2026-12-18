@@ -1,10 +1,11 @@
 name: Publish to npm
 
 on:
-  push:
-    tags:
-      - "v*"
   workflow_dispatch:
+  # Uncomment after enabling npm Trusted Publishing or adding NPM_TOKEN secret:
+  # push:
+  #   tags:
+  #     - "v*"
 
 permissions:
   contents: read
