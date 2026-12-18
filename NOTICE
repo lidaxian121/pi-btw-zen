@@ -1,0 +1,16 @@
+pi-btw-zen
+Copyright 2026 lidaxian121
+
+This product includes software adapted from @spinejit/pi-btw-cached
+(https://github.com/GhabiX/pi-btw-cached),
+Copyright 2026 GhabiX, licensed under the Apache License, Version 2.0.
+
+Modifications and additions by lidaxian121:
+- Added streaming Markdown modal, edge-to-edge wide layout (Alt+W),
+  and full-screen Zen mode (Alt+Z) with instant main-window swap (Alt+/).
+- Added cache-preserving agentic tool execution (tools:ro / tools:full / tools:off)
+  with live tool status indicators and collapsed per-exchange summaries.
+- Added session-context reconstruction fallback so /btw works immediately
+  after /reload or /resume while preserving the main session cache prefix.
+- Added /btw:fork (Ctrl+F) to promote a BTW side thread into a persisted
+  official Pi session (in-place switch, new tmux window, or save-only).
